@@ -43,4 +43,14 @@ ArgumentError (Invalid argument(s): Failed to load dynamic library 'libdart_ffi.
 
 A: Are you trying to build for android? Appflowy only supports desktops as of now
 
+## 7. Build failed on Ubuntu 20.04
+[issue #106](https://github.com/AppFlowy-IO/appflowy/issues/106)
+
+Q: I follow the BUILD_ON_LINUX.md and failed on step 10
+cargo make --profile development-linux-x86 flowy-sdk-dev
+
+To Reproduce
+Just follow the BUILD_ON_LINUX.md
+
+A: There are some issues in protobuf generation of appflowy on linux. If you skip that step, you can get it working. Protobuf has already been generated and is tracked in the repository. So it will work without regeneration as of now.
 
