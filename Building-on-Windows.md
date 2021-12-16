@@ -1,12 +1,16 @@
 ## How to build on Windows, please follow these simple steps.
 
-Note:
+**Note:**
 * Both Windows cmd and powershell can be used for running commands
 * Following steps are verified on
     - [x] Windows 10 X86_64
     - [ ] Windows 10 arm64
     - [ ] Windows 11 X86_64
     - [ ] Windows 11 arm64
+
+
+**Note:**
+* If you encounter any issues, have a look at [Troubleshooting](https://github.com/AppFlowy-IO/appflowy/wiki/Troubleshooting) first. If your issue is not included in the page, please create an [issue](https://github.com/AppFlowy-IO/appflowy/issues/new/choose) or ask on [Discord](https://discord.gg/9Q2xaN37tV).
 
 ## Step 1: Get source code
 ------------------------------
@@ -68,3 +72,10 @@ cargo make -p development-windows-x86 appflowy-windows-dev
 # for production
 cargo make -p production-windows-x86 appflowy-windows
 ```
+# Building in release mode
+1. Go to the appflowy/frontend/ directory.
+2. Run `cargo make --profile production-windows-x86 appflowy`
+
+The scripts are located in the appflowy/frontend/Makefile.toml file.
+
+The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/[OS]/Debug/AppFlowy/`.
