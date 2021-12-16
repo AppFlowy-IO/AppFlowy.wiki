@@ -6,7 +6,11 @@ In order to start developing you will need to setup your environment. We have se
   - [[Building on Windows]]
   - [[Building on Linux]]
   - [[Building with Docker]]
+
 # Architecture documentation
 * [[AppFlowy System Design]]
   - [[Domain Driven Design]]
 * [How we built AppFlowy with Flutter and Rust](https://github.com/AppFlowy-IO/appflowy/wiki/How-we-built-Appflowy-with-Flutter-and-Rust)
+
+# How-tos
+* [[How to contribute to translations|Translation]]
