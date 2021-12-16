@@ -78,4 +78,4 @@ cargo make -p production-windows-x86 appflowy-windows
 
 The scripts are located in the appflowy/frontend/Makefile.toml file.
 
-The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/[OS]/Debug/AppFlowy/`.
+The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/[OS]/Release/AppFlowy/`.
