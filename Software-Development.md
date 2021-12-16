@@ -1,0 +1,9 @@
+Welcome to the AppFlowy software development Wiki. Here you will find all of the ressources that you need to start developping on the AppFlowy project.
+
+# Environment setup
+In order to start developing you will need to setup your environment. We have setup instructions for Mac, Windows, Linux, as well as with a Docker container:
+  - [[Building on Mac]]
+  - [[Building on Windows]]
+  - [[Building on Linux]]
+  - [[Building with Docker]]
+# Architecture documentation
