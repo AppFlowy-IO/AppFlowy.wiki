@@ -151,4 +151,4 @@ cargo make --profile development-linux-x86 flowy-sdk-dev
 
 The scripts are located in the appflowy/frontend/Makefile.toml file.
 
-The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/linux/Debug/AppFlowy/`.
+The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/linux/Release/AppFlowy/`.
