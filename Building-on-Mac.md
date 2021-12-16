@@ -49,5 +49,12 @@ flutter config --enable-macos-desktop
 * Please also check the device selection, as of now AppFlowy only supports Desktop:
 ![device](https://user-images.githubusercontent.com/86001920/144546864-cebbf0c0-4eef-424e-93c7-e1e6b3a59669.png)
 
+# Building in release mode
+1. Go to the appflowy/frontend/ directory.
+2. Run `cargo make --profile production-mac-x86 appflowy` or `cargo make --profile production-mac-aarch64 appflowy`
+
+The scripts are located in the appflowy/frontend/Makefile.toml file.
+
+The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/[OS]/Debug/AppFlowy/`.
 
 * If you encounter any issues, have a look at [Troubleshooting](https://github.com/AppFlowy-IO/appflowy/wiki/Troubleshooting) first. If your issue is not included in the page, please create an [issue](https://github.com/AppFlowy-IO/appflowy/issues/new/choose) or ask on [Discord](https://discord.gg/9Q2xaN37tV).
