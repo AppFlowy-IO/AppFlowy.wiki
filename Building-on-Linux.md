@@ -1,6 +1,6 @@
 # How to build on Linux, please follow these simple steps.
 
-Note:
+**Note:**
 * The following steps are verified on
     - [x] lubuntu 20.04 - X86_64
     - [ ] ubuntu 20.04 - aarch64
@@ -10,6 +10,8 @@ Note:
     - [ ] Raspberry Pi OS - aarch64
 * You may need to disable hardware 3D acceleration if you are running AppFlowy in a VM. Otherwise, certain GL failures will prevent the app from launching.
 
+**Note**
+* If you encounter any issues, have a look at [Troubleshooting](https://github.com/AppFlowy-IO/appflowy/wiki/Troubleshooting) first. If your issue is not included in the page, please create an [issue](https://github.com/AppFlowy-IO/appflowy/issues/new/choose) or ask on [Discord](https://discord.gg/9Q2xaN37tV).
 
 ## Step 1: Install your build environment
 ------------------------------
@@ -114,9 +116,11 @@ cargo make -p production-linux-x86 appflowy-linux
 cd [frontend/]app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
 ./app_flowy
 ```
-# run Linux GUI application through x11 on windows (use MobaXterm)
-# for instance:
-# export DISPLAY=localhost:10
+* If using a virtual machine
+
+  - Run Linux GUI application through x11 on windows (use MobaXterm) for instance:
+
+`export DISPLAY=localhost:10`
 
 ## Step 5: Edit and run the application
 [VS Code]
@@ -141,4 +145,10 @@ cargo make --profile development-linux-x86 flowy-sdk-dev
 3. Go to the Run and Debug tab and then click the run button.
 ![Run the project](https://github.com/AppFlowy-IO/appflowy/blob/main/doc/imgs/run.png)
 
-* If you encounter any issues, have a look at [Troubleshooting](https://github.com/AppFlowy-IO/appflowy/wiki/Troubleshooting) first. If your issue is not included in the page, please create an [issue](https://github.com/AppFlowy-IO/appflowy/issues/new/choose) or ask on [Discord](https://discord.gg/9Q2xaN37tV).
+# Building in release mode
+1. Go to the appflowy/frontend/ directory.
+2. Run `cargo make --profile production-linux-x86 appflowy`
+
+The scripts are located in the appflowy/frontend/Makefile.toml file.
+
+The resulting binary file is located in `appflowy/frontend/app_flowy/product/x.x.x/linux/Debug/AppFlowy/`.
