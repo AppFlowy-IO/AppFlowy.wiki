@@ -15,7 +15,7 @@
 
 ## Step 1: Install your build environment
 ------------------------------
-There's no point continuing if this doesn't work for you. Feel free to ask questions on our Discord so that we may refire this document and make the process as easy as possible for you.
+There's no point continuing if this doesn't work for you. Feel free to ask questions on our Discord so that we may refine this document and make the process as easy as possible for you.
 
 1. Install system prerequisites
 ```shell
@@ -71,7 +71,7 @@ However, you should fork the code instead if you wish to submit patches.
 
 1. Change to the frontend directory
 ```shell
-cd [appflowy/]frontend
+cd appflowy/frontend
 ```
 2. Install cargo make
 ```shell
@@ -113,7 +113,7 @@ cargo make -p production-linux-x86 appflowy-linux
 ------------------------------
 
 ```
-cd [frontend/]app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
+cd appflowy/frontend/app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
 ./app_flowy
 ```
 * If using a virtual machine
@@ -126,23 +126,7 @@ cd [frontend/]app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
 [VS Code]
 1. Open the app_flowy folder located at xx/appflowy/frontend/app_flowy with VS Code.
 
-2. Edit the frontend/scripts/build_sdk.sh file and select the correct script by commenting out the macos line and uncommenting the correct Linux line.
-
-```shell
-# for macOS
-#cargo make --profile development-mac flowy-sdk-dev
-
-# for Windows
-#cargo make --profile development-windows flowy-sdk-dev
-
-# for Linux x86
-cargo make --profile development-linux-x86 flowy-sdk-dev
-
-# for Linux aarch64
-#cargo make --profile development-linux-aarch64 flowy-sdk-dev
-```
-
-3. Go to the Run and Debug tab and then click the run button.
+2. Go to the Run and Debug tab and then click the run button.
 ![Run the project](https://github.com/AppFlowy-IO/appflowy/blob/main/doc/imgs/run.png)
 
 # Building in release mode
