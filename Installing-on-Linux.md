@@ -1,5 +1,17 @@
 AppFlowy currently does not have a formal Linux installation process. However, the application can quickly and easily be installed by the end user.
 
+**Note:** AppFlowy requires glibc >= 2.32 however this version is not yet available in some common linux distributions. For the record, glibc 2.33 is available on Debian testing and Ubuntu 21.04:
+
+**Note:**
+* The following steps are verified on
+    - [x] lubuntu 20.04 - X86_64
+    - [ ] ubuntu 20.04 - aarch64
+    - [ ] redhat - X86_64
+    - [x] Arch Linux - X86_64
+    - [ ] Deepin - X86_64
+    - [ ] Raspberry Pi OS - aarch64
+
+
 ## Steps to install AppFlowy on Linux**
 1. Download the latest archive file from the [Releases](https://github.com/AppFlowy-IO/appflowy/releases) page.
 2. Extract the archive in a location of your choice (i.e. /opt/)
