@@ -14,4 +14,4 @@ In order to start developing you will need to setup your environment. We have se
 
 # How-tos
 * [[How to contribute to translations|Translation]]
-* [[How to submit your first PR!|First_PR]]
+* [[How to submit your first PR!|How-to-submit-your-first-PR]]
