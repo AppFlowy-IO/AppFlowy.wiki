@@ -115,7 +115,7 @@ cargo make flowy_dev
 ------------------------------
 
 ```shell
-cd appflowy/frontend/app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
+cd app_flowy/product/0.0.2/linux/Debug/AppFlowy
 ```
 ```shell
 ./app_flowy
