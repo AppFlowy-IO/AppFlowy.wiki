@@ -86,34 +86,38 @@ cargo install --force duckscript_cli
 cargo make flowy_dev
 ```
 5. [Optional] Generate protobuf for dart (if you wish to modify the shared-lib's entities)
-```shell
-# Caution : Not working on Arch Linux yet
-# Make sure to install protobuf-compiler at first. See step 1
-cargo make -p development-linux-x86 pb
-```
+   * Caution : Not working on Arch Linux yet
+   Make sure to install protobuf-compiler at first. See step 1
+   ```shell
+   cargo make -p development-linux-x86 pb
+   ```
 6. [Optional] Build flowy-sdk-dev (dart-ffi)
-```shell
-# for development
-cargo make --profile development-linux-x86 flowy-sdk-dev
-
-# for production
-cargo make --profile production-linux-x86 flowy-sdk-release
-```
+   * For development
+   ```shell
+   cargo make --profile development-linux-x86 flowy-sdk-dev
+   ```
+   * For production
+   ```shell
+   cargo make --profile production-linux-x86 flowy-sdk-release
+   ```
 
 7. Build app_flowy
-```shell
-# for development
-cargo make -p development-linux-x86 appflowy-linux-dev
-
-# for production, find binary from app_flowy/product/<version>/linux/<build type>/AppFlowy/
-cargo make -p production-linux-x86 appflowy-linux
-```
+   * For development
+   ```shell
+   cargo make -p development-linux-x86 appflowy-linux-dev
+   ```
+   * For production, find binary from app_flowy/product/<version>/linux/<build type>/AppFlowy/
+   ```shell
+   cargo make -p production-linux-x86 appflowy-linux
+   ```
 
 ## Step 4: Run the application
 ------------------------------
 
-```
+```shell
 cd appflowy/frontend/app_flowy/product/0.0.2/linux/Debug/AppFlowy/app_flowy
+```
+```shell
 ./app_flowy
 ```
 * If using a virtual machine
