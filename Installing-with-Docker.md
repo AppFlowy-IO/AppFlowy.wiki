@@ -21,11 +21,11 @@ These steps are identical on all operating systems.
 
 * Step 1: Download the Docker file.
 ```bash
-wget https://github.com/AppFlowy-IO/appflowy/blob/main/doc/docker-buildfiles/Dockerfile 
+wget https://github.com/AppFlowy-IO/appflowy/blob/main/frontend/scripts/docker-buildfiles/Dockerfile
 ```
 * Step 2: Download the docker-compose file.
 ```bash
-wget https://github.com/AppFlowy-IO/appflowy/blob/main/doc/docker-buildfiles/docker-compose.yml
+wget https://github.com/AppFlowy-IO/appflowy/blob/main/frontend/scripts/docker-buildfiles/docker-compose.yml
 ```
 * Step 3: Provide access of appflowy to X session
 ```{bash}
